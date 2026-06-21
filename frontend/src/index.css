@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  /* Alwan l-Neumorphism */
+  --color-neumorphic-bg: #e0e5ec;
+  --color-neumorphic-bgDark: #1e222b;
+
+  /* Les ombres (Box Shadows) dyal Neumorphism */
+  --shadow-neu-flat: 9px 9px 16px #bcbfc5, -9px -9px 16px #ffffff;
+  --shadow-neu-pressed:
+    inset 9px 9px 16px #bcbfc5, inset -9px -9px 16px #ffffff;
+
+  --shadow-neu-dark-flat: 6px 6px 12px #15181f, -6px -6px 12px #272c37;
+  --shadow-neu-dark-pressed:
+    inset 6px 6px 12px #15181f, inset -6px -6px 12px #272c37;
+}
+
+body {
+  @apply bg-neumorphic-bgDark text-gray-200 font-sans overflow-hidden;
+}
+
+/* Custom Scrollbar clean bach t-mashi m3a l-design */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #272c37;
+  border-radius: 10px;
+}
